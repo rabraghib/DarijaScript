@@ -6,7 +6,7 @@ import (
 	"io"
 	"os"
 
-	"github.com/rabraghib/darijascript/src/runtime"
+	"github.com/rabraghib/darijascript/v2/src/runtime"
 	"github.com/spf13/cobra"
 )
 

@@ -6,7 +6,7 @@ import (
 	"io"
 	"os"
 
-	"github.com/rabraghib/darijascript/src/parser"
+	"github.com/rabraghib/darijascript/v2/src/parser"
 )
 
 type Evaluator struct {

@@ -8,8 +8,8 @@ import (
 	"os"
 	"syscall/js"
 
-	"github.com/rabraghib/darijascript/src/interpreter"
-	"github.com/rabraghib/darijascript/src/runtime"
+	"github.com/rabraghib/darijascript/v2/src/interpreter"
+	"github.com/rabraghib/darijascript/v2/src/runtime"
 )
 
 // Waiting on a Go channel yields to JavaScript so the worker can receive input.

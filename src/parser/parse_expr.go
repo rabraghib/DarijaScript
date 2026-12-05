@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strconv"
 
-	"github.com/rabraghib/darijascript/src/lexer"
+	"github.com/rabraghib/darijascript/v2/src/lexer"
 )
 
 // Higher numbers bind more tightly. Only assignment associates to the right.

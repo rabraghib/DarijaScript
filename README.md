@@ -11,7 +11,7 @@ DarijaScript is an experimental programming language inspired by Moroccan Arabic
 Install [Go](https://go.dev/), then install the CLI:
 
 ```bash
-go install github.com/rabraghib/darijascript@latest
+go install github.com/rabraghib/darijascript/v2@latest
 ```
 
 Add your Go bin directory to `PATH`. Run a `.ds` file or start an interactive session:

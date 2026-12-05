@@ -3,7 +3,7 @@ package src
 import (
 	"testing"
 
-	"github.com/rabraghib/darijascript/src/lexer"
+	"github.com/rabraghib/darijascript/v2/src/lexer"
 )
 
 func TestLexer(t *testing.T) {

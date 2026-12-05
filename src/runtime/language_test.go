@@ -7,8 +7,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/rabraghib/darijascript/src/interpreter"
-	"github.com/rabraghib/darijascript/src/runtime"
+	"github.com/rabraghib/darijascript/v2/src/interpreter"
+	"github.com/rabraghib/darijascript/v2/src/runtime"
 )
 
 func execute(source, input string) (string, error) {

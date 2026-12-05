@@ -5,8 +5,8 @@ import (
 	"os"
 	"testing"
 
-	"github.com/rabraghib/darijascript/src/lexer"
-	"github.com/rabraghib/darijascript/src/parser"
+	"github.com/rabraghib/darijascript/v2/src/lexer"
+	"github.com/rabraghib/darijascript/v2/src/parser"
 )
 
 func TestParser(t *testing.T) {

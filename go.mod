@@ -1,4 +1,4 @@
-module github.com/rabraghib/darijascript
+module github.com/rabraghib/darijascript/v2
 
 go 1.20
 

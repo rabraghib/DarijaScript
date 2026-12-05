@@ -3,7 +3,7 @@ package parser
 import (
 	"fmt"
 
-	"github.com/rabraghib/darijascript/src/lexer"
+	"github.com/rabraghib/darijascript/v2/src/lexer"
 )
 
 type Parser struct {
