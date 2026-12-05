@@ -1,3 +1,12 @@
+## [2.0.2](https://github.com/rabraghib/DarijaScript/compare/v2.0.1...v2.0.2) (2026-12-05)
+
+
+### Bug Fixes
+
+* use v2 module path for Go releases ([#4](https://github.com/rabraghib/DarijaScript/issues/4)) ([e002d19](https://github.com/rabraghib/DarijaScript/commit/e002d194c42755eea19d3f056767c9022198e4cb))
+
+
+
 ## [2.0.1](https://github.com/rabraghib/DarijaScript/compare/v2.0.0...v2.0.1) (2026-10-11)
 
 
