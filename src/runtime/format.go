@@ -3,7 +3,7 @@ package runtime
 import (
 	"strings"
 
-	"github.com/rabraghib/darijascript/src/lexer"
+	"github.com/rabraghib/darijascript/v2/src/lexer"
 )
 
 // Format validates first and retains comments and string values.

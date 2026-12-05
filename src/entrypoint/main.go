@@ -2,7 +2,7 @@
 
 package entrypoint
 
-import "github.com/rabraghib/darijascript/cmd"
+import "github.com/rabraghib/darijascript/v2/cmd"
 
 func Entrypoint() {
 	cmd.Execute()

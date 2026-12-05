@@ -4,8 +4,8 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/rabraghib/darijascript/src/lexer"
-	"github.com/rabraghib/darijascript/src/parser"
+	"github.com/rabraghib/darijascript/v2/src/lexer"
+	"github.com/rabraghib/darijascript/v2/src/parser"
 )
 
 type RuntimeError struct {

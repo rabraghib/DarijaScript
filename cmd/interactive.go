@@ -6,8 +6,8 @@ import (
 	"io"
 	"strings"
 
-	"github.com/rabraghib/darijascript/src/interpreter"
-	"github.com/rabraghib/darijascript/src/runtime"
+	"github.com/rabraghib/darijascript/v2/src/interpreter"
+	"github.com/rabraghib/darijascript/v2/src/runtime"
 	"github.com/spf13/cobra"
 )
 

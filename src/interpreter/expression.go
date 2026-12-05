@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"math"
 
-	"github.com/rabraghib/darijascript/src/parser"
+	"github.com/rabraghib/darijascript/v2/src/parser"
 )
 
 func (eval *Evaluator) evaluateExpression(expression parser.Expression) (value interface{}, err error) {

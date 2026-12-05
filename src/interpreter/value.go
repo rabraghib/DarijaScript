@@ -7,7 +7,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/rabraghib/darijascript/src/parser"
+	"github.com/rabraghib/darijascript/v2/src/parser"
 )
 
 // A list owns its slice header so append/remove remain visible through aliases.

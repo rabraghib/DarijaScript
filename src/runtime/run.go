@@ -9,9 +9,9 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	"github.com/rabraghib/darijascript/src/interpreter"
-	"github.com/rabraghib/darijascript/src/lexer"
-	"github.com/rabraghib/darijascript/src/parser"
+	"github.com/rabraghib/darijascript/v2/src/interpreter"
+	"github.com/rabraghib/darijascript/v2/src/lexer"
+	"github.com/rabraghib/darijascript/v2/src/parser"
 )
 
 func tokenize(source string) ([]*lexer.Token, error) {

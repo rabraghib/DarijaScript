@@ -1,6 +1,6 @@
 package parser
 
-import "github.com/rabraghib/darijascript/src/lexer"
+import "github.com/rabraghib/darijascript/v2/src/lexer"
 
 type Program struct {
 	Statements []Statement
